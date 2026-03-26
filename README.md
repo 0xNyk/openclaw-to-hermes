@@ -4,6 +4,17 @@ Migrate from [OpenClaw](https://github.com/openclaw/openclaw) to [Hermes Agent](
 
 Built from a real production migration. Fixes every issue we found in the existing `hermes-migrate` tool.
 
+> **Note:** As of Hermes Agent v0.3.0+, the native `hermes claw migrate` command now covers the full migration path — including the bugs this tool was originally built to fix. **For new migrations, use the native command first:**
+>
+> ```bash
+> hermes claw migrate              # Interactive migration
+> hermes claw migrate --preset full --overwrite  # Full migration
+> ```
+>
+> This tool remains useful as a reference implementation and for users on older Hermes versions (pre-v0.3.0) where the native migration had known issues.
+
+
+
 ## What It Does
 
 - Discovers all OpenClaw agents, workspaces, channels, and credentials
