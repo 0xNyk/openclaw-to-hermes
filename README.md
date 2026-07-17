@@ -174,6 +174,10 @@ pytest
 ruff check .
 ```
 
+## Support
+
+Maintained by [Nyk](https://nyk.dev). If this migration tool helps your work, [sponsor its continued maintenance](https://github.com/sponsors/0xNyk) or follow [@nykdotdev](https://x.com/nykdotdev).
+
 ## License
 
 MIT
